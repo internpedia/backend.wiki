@@ -1,14 +1,14 @@
-models.py
-admin.py
-views.py
-settings.py
-urls.py
-serializers.py (gotta create the file)
+1. models.py
+2. admin.py
+3. views.py
+4. settings.py
+5. urls.py
+6. serializers.py (gotta create the file)
 
 maybe:
-migrations.py
+1. migrations.py
 
 others:
-webscraper.py
-typesense.py
+1. webscraper.py
+2. typesense.py
 
