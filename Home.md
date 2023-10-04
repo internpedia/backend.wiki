@@ -1,18 +1,18 @@
 Welcome to the backend wiki!
 
-Tasks:
+# Tasks:
 
-First sprint
+## First sprint
 1. Creating admin profiles (createsuperuser)
 2. Web scrape for internships (Nhu)
 3. Implementing models and migrations
 4. Serializers
 
-Second sprint
+## Second sprint
 5. Typesense - for keyword search engine
 6. API endpoints and views
 
-Third sprint
+## Third sprint
 7. Typesense
 8. Authentication + permissions (log in / sign up)
 
