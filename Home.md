@@ -4,7 +4,7 @@ Welcome to the backend wiki!
 
 ## First sprint
 1. Creating admin profiles (createsuperuser)
-2. Web scrape for internships (Nhu)
+2. Web scrape for internships
 3. Implementing models and migrations
 4. Serializers
 
